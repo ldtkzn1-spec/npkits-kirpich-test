@@ -1,0 +1,1 @@
+# npkits-kirpich-test
